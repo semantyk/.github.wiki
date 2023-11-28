@@ -6,3 +6,6 @@
   <br>
   <b>August 31, 2017</b>
 </p>
+
+## Index
+- [Commit Structure](https://github.com/semantyk/.github/wiki/Commit-Structure)
