@@ -1,2 +1,2 @@
-* [Home](Home)
-  * [Commit Structure](Commit-Structure)
+* [🏠 Home](Home)
+  * [🌟 Commit Structure](Commit-Structure)
