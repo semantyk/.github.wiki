@@ -1,0 +1,1 @@
+_Copyright © [Semantyk](https://www.semantyk.com) 2023. All rights reserved._
