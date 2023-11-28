@@ -30,8 +30,7 @@ This file defines the structure of commits for Semantyk projects.
 
 ```
 <type>: <subject>
-
-<body>
+• <body>
 
 <footer>
 ```
