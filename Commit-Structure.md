@@ -1,4 +1,4 @@
-## [Documentation](https://github.com/semantyk/.github/wiki) | [Semantyk](https://www.semantyk.com)
+### [Documentation](https://github.com/semantyk/.github/wiki) | [Semantyk](https://www.semantyk.com)
 
 This file defines the structure of commits for Semantyk projects.
 
