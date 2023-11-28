@@ -45,8 +45,3 @@ This file defines the structure of commits for Semantyk projects.
 
 Closes #123
 ```
-
-<i>Copyright © <a href="https://www.semantyk.com">Semantyk</a> 2023. All
-rights
-reserved.
-</i>
